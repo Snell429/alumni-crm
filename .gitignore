@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+dist/
+outputs/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+# Ancien fichier vide ; le manifeste actif est frontend/package.json.
+/frontend/backage.json
