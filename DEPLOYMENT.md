@@ -2,6 +2,23 @@
 
 Le dépôt contient deux projets déployables : **frontend** (React/Vite) et **backend** (FastAPI). PostgreSQL doit être hébergé en ligne, par exemple via une intégration PostgreSQL du Marketplace Vercel. La base locale sur votre ordinateur n'est pas accessible depuis les fonctions Vercel.
 
+## Instance en ligne
+
+D?ploiement initial v?rifi? le 1er janvier 2027 :
+
+- Application : https://alumni-crm-nine.vercel.app
+- API : https://alumni-crm-api.vercel.app
+- Documentation API : https://alumni-crm-api.vercel.app/docs
+- Base : Neon PostgreSQL, offre gratuite, r?gion Francfort.
+
+Les deux projets Vercel sont reli?s au d?p?t GitHub `Snell429/alumni-crm`, avec les r?pertoires racines `frontend` et `backend`. Les modifications publi?es sur la branche de production sont d?ploy?es par Vercel.
+
+La base locale a ?t? sauvegard?e puis copi?e : 21 ?tudiants, 23 comptes et 15 tables. Le contenu int?gral, les s?quences, les contraintes et les d?clencheurs ont ?t? compar?s. Les mots de passe existants sont conserv?s. Les deux bases sont d?sormais ind?pendantes : aucune synchronisation automatique n'est install?e. Les sauvegardes et param?tres priv?s restent dans `outputs/deployment/`, ignor? par Git.
+
+**Emails : les invitations sont d?sactiv?es en production (`SMTP_ENABLED=false`).** Configurer une nouvelle cl? SMTP d?di?e et les autorisations du fournisseur, puis tester une invitation avant activation. Les anciens liens d'invitation locaux doivent ?tre renouvel?s pour pointer vers le site public. Les comptes dont le mot de passe n'a pas encore ?t? d?fini n?cessitent une nouvelle invitation.
+
+La recette HTTP a v?rifi? les pages principales, le bundle utilisant l'API distante, les autorisations CORS, la sant? PostgreSQL et la lecture authentifi?e avec le compte administrateur migr?. Une requ?te anonyme vers les ?tudiants re?oit bien une erreur 401. La connexion interactive avec votre mot de passe habituel reste ? confirmer dans le navigateur.
+
 ## Architecture
 
 ```text
