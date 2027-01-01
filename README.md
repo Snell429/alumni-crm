@@ -2,6 +2,15 @@
 
 Application de suivi du parcours étudiant, de l’inscription à la vie professionnelle, et d’animation du réseau des anciens diplômés. Le frontend React communique avec une API FastAPI et une base PostgreSQL.
 
+## Accéder à l’application en ligne
+
+**[Ouvrir Alumni CRM sur Vercel](https://alumni-crm-nine.vercel.app)**
+
+Connectez-vous avec votre compte existant. Aucun démarrage local du frontend, du backend ou de PostgreSQL n’est nécessaire pour utiliser cette version.
+
+- [Documentation interactive de l’API](https://alumni-crm-api.vercel.app/docs)
+- [Guide de déploiement et état des services](DEPLOYMENT.md)
+
 ## Fonctionnalités
 
 - **Étudiants et alumni** : annuaire, recherche multicritère, fiche complète, matricule automatique et statuts scolaires distincts.
