@@ -127,6 +127,15 @@ npm run build
 
 Les tests backend utilisent des schémas PostgreSQL isolés avec annulation des données de test ; l’envoi SMTP y est simulé. Les contrôles visuels locaux utilisent des données isolées dans le navigateur et n’écrivent pas dans la base de l’application.
 
+## Guide d’animation du réseau Alumni
+
+Le guide opérationnel destiné au service relations entreprises complète le rapport de projet. Il couvre les responsabilités, l’accueil des diplômés, la mise à jour des profils, les campagnes, le mentorat, les newsletters et le suivi de l’insertion. Il inclut un calendrier annuel, des fiches de suivi et des modèles de messages, en distinguant les fonctionnalités actuelles des procédures proposées.
+
+- [Version Word modifiable](docs/guides/Guide_processus_animation_reseau_Alumni_CRM.docx)
+- [Version PDF](docs/guides/Guide_processus_animation_reseau_Alumni_CRM.pdf)
+
+Les paramètres de messagerie de production doivent être configurés et testés avant d’activer les invitations. Le lancement d’une campagne enregistre des sollicitations dans l’application et n’envoie pas d’email de campagne.
+
 ## Confidentialité
 
 Conservez les secrets dans `.env`, exclu de Git. Ne publiez ni mots de passe, ni clés SMTP/API, ni jetons ou liens d’invitation. Pour les captures d’écran du rapport et la démonstration, privilégiez des données fictives et masquez les informations personnelles.
