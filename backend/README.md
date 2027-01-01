@@ -8,6 +8,7 @@ API FastAPI de suivi des étudiants et des anciens diplômés. Elle gère les pa
 - [Routes, permissions et règles métier](API.md)
 - [Configuration des invitations par email](EMAIL_INVITATIONS.md)
 - [Frontend et interface utilisateur](../frontend/README.md)
+- [Déploiement Vercel et PostgreSQL distant](../DEPLOYMENT.md)
 
 ## Prérequis
 

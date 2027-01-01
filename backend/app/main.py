@@ -11,6 +11,7 @@ from sqlalchemy.orm import Session
 from app.api.deps import get_db
 from app.api.v1.router import router
 from app.core.security import signing_key
+from app.core.config import get_settings
 from app.db.init_db import init_db
 from app.db.session import engine
 from starlette.concurrency import run_in_threadpool
@@ -20,7 +21,8 @@ from starlette.concurrency import run_in_threadpool
 async def lifespan(app: FastAPI):
     signing_key()
     try:
-        await run_in_threadpool(init_db, engine)
+        if get_settings().auto_create_tables:
+            await run_in_threadpool(init_db, engine)
     except SQLAlchemyError:
         engine.dispose()
         raise RuntimeError(
@@ -44,7 +46,7 @@ async def database_error(request, error):
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_origins=get_settings().allowed_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

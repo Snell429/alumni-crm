@@ -22,6 +22,7 @@ Application de suivi du parcours étudiant, de l’inscription à la vie profess
 | [API](backend/API.md) | Routes, permissions et règles métier. |
 | [Invitations email](backend/EMAIL_INVITATIONS.md) | SMTP, liens d’invitation, première connexion et suivi d’envoi. |
 | [Frontend](frontend/README.md) | Interface, recherche globale, graphiques et intégration à FastAPI. |
+| [Déploiement Vercel](DEPLOYMENT.md) | Deux projets frontend/API, PostgreSQL distant et variables d'environnement. |
 
 ## Installation initiale
 
